@@ -85,11 +85,11 @@
   {
    "name": "Sohoj Store",
    "package": "com.nasheed.sohoj.store",
-   "versionName": "0.3.0",
-   "versionCode": 4,
+   "versionName": "0.4.4",
+   "versionCode": 9,
    "desc": "All Sohoj apps in one place",
    "size": "0.2 MB",
-   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Store-v0.3.0.apk",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Store-v0.4.4.apk",
    "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/store.png"
   }
  ]
