@@ -1,0 +1,96 @@
+{
+ "store": "Sohoj Store",
+ "updated": "2026-12-18",
+ "apps": [
+  {
+   "name": "Sohoj Send",
+   "package": "com.nasheed.sohoj.send",
+   "versionName": "2.3.12",
+   "versionCode": 30,
+   "desc": "Send files to any device",
+   "size": "7.2 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Send-v2.3.12.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/send.png"
+  },
+  {
+   "name": "Sohoj Files",
+   "package": "com.nasheed.explorer",
+   "versionName": "0.6.48",
+   "versionCode": 89,
+   "desc": "Fast, clean file manager",
+   "size": "2.8 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/SohojFiles-v0.6.48.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/files.png"
+  },
+  {
+   "name": "Sohoj Prompter",
+   "package": "com.nasheed.sohoj.prompter",
+   "versionName": "1.5.4",
+   "versionCode": 20,
+   "desc": "Teleprompter for video",
+   "size": "0.4 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/SohojPrompter-v1.5.4.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/prompter.png"
+  },
+  {
+   "name": "Sohoj Board",
+   "package": "com.nasheed.sohoj.keyboard",
+   "versionName": "1.0.22",
+   "versionCode": 23,
+   "desc": "Bengali + English keyboard",
+   "size": "36.6 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Board-v1.0.22.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/board.png"
+  },
+  {
+   "name": "Sohoj Browser",
+   "package": "com.nasheed.sohoj.browser",
+   "versionName": "1.3.7",
+   "versionCode": 23,
+   "desc": "Private, fast browser",
+   "size": "10.3 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Browser-v1.3.7.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/browser.png"
+  },
+  {
+   "name": "Sohoj Editor",
+   "package": "com.nasheed.sohoj.voicestudio",
+   "versionName": "1.5.2",
+   "versionCode": 11,
+   "desc": "Voice and video editor",
+   "size": "1.4 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/SohojEditor-v1.5.2.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/editor.png"
+  },
+  {
+   "name": "সহজ চ্যাট",
+   "package": "com.nasheedulislam.chatbash",
+   "versionName": "2.0.2",
+   "versionCode": 4,
+   "desc": "AI chat in Bengali",
+   "size": "0.4 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/ChatBash-v2.0.2-native.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/chat.png"
+  },
+  {
+   "name": "Sohoj Code",
+   "package": "com.nasheed.sohoj.code",
+   "versionName": "1.0.3",
+   "versionCode": 4,
+   "desc": "Code editor on phone",
+   "size": "0.4 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Code-v1.0.3.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/code.png"
+  },
+  {
+   "name": "Sohoj Store",
+   "package": "com.nasheed.sohoj.store",
+   "versionName": "0.3.0",
+   "versionCode": 4,
+   "desc": "All Sohoj apps in one place",
+   "size": "0.2 MB",
+   "apk": "https://github.com/nasheed1/sohoj-store/releases/download/apps-v1/Sohoj-Store-v0.3.0.apk",
+   "icon": "https://raw.githubusercontent.com/nasheed1/sohoj-store/main/icons/store.png"
+  }
+ ]
+}
